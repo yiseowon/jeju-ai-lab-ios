@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="JejuFlow/Assets.xcassets/AppIcon.appiconset/AppIcon.png" width="120" alt="제주 AI Lab 앱 아이콘">
+  <img src="docs/readme-logo.png" width="120" alt="제주 AI Lab 앱 아이콘">
 </p>
 
 <h1 align="center">제주 AI Lab</h1>
