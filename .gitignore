@@ -1,0 +1,17 @@
+# Xcode
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.xcscmblueprint
+
+# Local secrets
+JejuFlow/Secrets.plist
+
+# Codex working files
+work/
+outputs/
+
+# macOS
+.DS_Store
